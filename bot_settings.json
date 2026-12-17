@@ -6,7 +6,7 @@
   "total_predictions": 8880,
   "correct_predictions": 1226,
   "last_adjustment": null,
-  "last_fast_learning": "2026-12-16T22:06:57.338778",
+  "last_fast_learning": "2026-12-17T18:52:49.213349",
   "mistake_patterns": {
     "high_rsi": 4750,
     "low_volume": 5083,
